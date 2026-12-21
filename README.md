@@ -14,8 +14,8 @@ C3 Pocket 是一台 ESP32-C3 离线迷你掌机，内置九款游戏和一个摩
 | OLED GND | GND | 共地 |
 | OLED SDA | GPIO4 | I²C 数据 |
 | OLED SCL 或 SCK | GPIO5 | I²C 时钟 |
-| 新增按钮 A（左键） | GPIO7 和 GND | 板上标为 7，固件启用内部上拉 |
-| 原有按钮 B（右键） | GPIO6 和 GND | 板上标为 6，固件启用内部上拉 |
+| 按钮 A（左键） | 略 | 自行配置 |
+| 按钮 B（右键） | 略 | 自行配置 |
 
 默认 OLED 地址为 `0x3C`，I²C 频率为 400 kHz。引脚、地址、时钟和按键阈值集中在 [Config.h](C3Pocket/Config.h)。屏幕无显示时，先检查供电、SDA/SCL 和模块地址，并确认模块为 I²C 接口、SSD1306 驱动和 128×32 分辨率。
 
